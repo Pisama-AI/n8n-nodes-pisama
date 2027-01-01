@@ -26,16 +26,17 @@ validation rules. Release history is recorded in
 
 ## Configure
 
-Create the credential in n8n (Credentials, New, Pisama API):
+The node talks to whichever Pisama server you use. Pick your column, then create the
+credential in n8n (Credentials, New, Pisama API):
 
-| Credential field | Value |
-|---|---|
-| API Key | Key from [pisama.ai/settings/api-keys](https://pisama.ai/settings/api-keys) (starts with `pisama_`) |
-| API URL | `https://api.pisama.ai/api/v1` (default) |
-| Webhook Secret | Required: register the workflow in Pisama to obtain it (unsigned executions are rejected) |
+| Credential field | Pisama platform ([pisama.ai](https://pisama.ai)) | Self-hosted [pisama-n8n](https://github.com/Pisama-AI/pisama-n8n) server (retired, no updates) |
+|---|---|---|
+| API Key | Key from [pisama.ai/settings/api-keys](https://pisama.ai/settings/api-keys) (starts with `pisama_`) | Your `PISAMA_API_KEY` value |
+| API URL | `https://api.pisama.ai/api/v1` (default) | `http://your-server:8400/api/v1` |
+| Webhook Secret | Required: register the workflow in Pisama to obtain it (unsigned executions are rejected) | Optional: set to `PISAMA_WEBHOOK_SECRET` to enforce HMAC, or leave empty |
 
-The credential Test button checks `{API URL}/health` and turns green when the
-server answers.
+The credential Test button checks `{API URL}/health` and validates green against both
+servers.
 
 ## Use
 
