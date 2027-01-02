@@ -19,6 +19,14 @@ const EXCEPTIONS = [
 		package: 'zod',
 		expires: '2027-02-01',
 	},
+	{
+		// Uncaught exception in axios, reached only through n8n's development tools, which pin
+		// axios 1.20.0. This package ships no runtime dependencies and audit:production stays
+		// strict. n8n's newest tools drop axios but bring in domutils with two advisories.
+		advisory: 'GHSA-6746-99mh-37fc',
+		package: 'axios',
+		expires: '2027-02-01',
+	},
 ];
 
 const BLOCKING_SEVERITIES = new Set(['high', 'critical']);
