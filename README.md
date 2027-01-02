@@ -29,7 +29,7 @@ validation rules. Release history is recorded in
 The node talks to whichever Pisama server you use. Pick your column, then create the
 credential in n8n (Credentials, New, Pisama API):
 
-| Credential field | Pisama platform ([pisama.ai](https://pisama.ai)) | Self-hosted [pisama-n8n](https://github.com/Pisama-AI/pisama-n8n) server |
+| Credential field | Pisama platform ([pisama.ai](https://pisama.ai)) | Self-hosted [pisama-n8n](https://github.com/Pisama-AI/pisama-n8n) server (retired, no updates) |
 |---|---|---|
 | API Key | Key from [pisama.ai/settings/api-keys](https://pisama.ai/settings/api-keys) (starts with `pisama_`) | Your `PISAMA_API_KEY` value |
 | API URL | `https://api.pisama.ai/api/v1` (default) | `http://your-server:8400/api/v1` |
@@ -77,9 +77,8 @@ issues.
 ## Package lifecycle
 
 This is the supported n8n community-node integration. The separate
-[`pisama-n8n`](https://github.com/Pisama-AI/pisama-n8n) repository is the
-self-hosted analysis service and dashboard. They serve different roles and
-neither replaces the other.
+[`pisama-n8n`](https://github.com/Pisama-AI/pisama-n8n) self-hosted server is
+retired and gets no updates. The node still works with one that is running.
 
 ## Self-hosted Pisama
 
